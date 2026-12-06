@@ -6,6 +6,7 @@ function findMax(elements) {
     return elements[0];
   }
   let max = -Infinity;
+
   for (let element of elements) {
     if (element > max) {
       max = element;

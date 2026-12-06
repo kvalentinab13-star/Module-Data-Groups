@@ -5,9 +5,7 @@ function dedupe(array) {
   if (array.length === new Set(array).size) {
     return [...array];
   }
-  if (array.length === new Set(array).size) {
-    return [...array];
-  }
+
   return [...new Set(array)];
 }
 

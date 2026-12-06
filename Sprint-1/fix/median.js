@@ -10,7 +10,9 @@ function calculateMedian(list) {
     return null;
   }
 
-  const copyList = [...list].filter((item) => typeof item === "number");
+  const copyList = [...list].filter(
+    (item) => typeof item === "number" && !Number.isNaN(item)
+  );
 
   if (copyList.length === 0) {
     return null;
