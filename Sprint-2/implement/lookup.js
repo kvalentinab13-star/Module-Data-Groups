@@ -1,4 +1,5 @@
-function createLookup() {
+function createLookup(array) {
+  return Object.fromEntries(array);
   // implementation here
 }
 
