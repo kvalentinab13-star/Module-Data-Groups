@@ -16,6 +16,7 @@ function invert(obj) {
   return invertedObj;
 }
 
+module.exports = invert;
 // a) What is the current return value when invert is called with { a : 1 }
 console.log(invert({a : 1}));
 // the current return value is { key: 1 }, because the .key in line 13, we`re taking the literal name. 

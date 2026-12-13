@@ -12,6 +12,9 @@ const author = {
   alive: true,
 };
 
+const array = [];
+
 for (const value of Object.values(author)) {
-  console.log(value);
+  array.push(value);
 }
+console.log(array);

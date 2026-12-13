@@ -3,9 +3,9 @@ function tally(array) {
         throw new Error();
     }
     
-const result = {};
+    const result = {};
 
-array.forEach(element => {
+    array.forEach(element => {
     if (result[element]) {
         result[element]++;
     }

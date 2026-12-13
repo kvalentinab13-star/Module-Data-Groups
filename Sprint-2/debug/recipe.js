@@ -9,6 +9,13 @@ const recipe = {
   serves: 2,
   ingredients: ["olive oil", "tomatoes", "salt", "pepper"],
 };
+
 for (const [key, value] of Object.entries(recipe)) {
-  console.log(`${key}: ${value}`);
+  if (key === "ingredients") {
+    for (const ingredient of value) {
+      console.log(ingredient);
+    }
+  } else {
+    console.log(`${key}: ${value}`);
+  }
 }
