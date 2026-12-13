@@ -10,3 +10,8 @@ test("parses querystring values containing =", () => {
     "equation": "x=y+1",
   });
 });
+
+// test confirmar que sea string
+test("returns an error when queryString is not a string", () => {
+  expect(() => parseQueryString(123)).toThrow(TypeError);
+});
