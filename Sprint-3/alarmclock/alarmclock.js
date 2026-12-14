@@ -1,4 +1,37 @@
-function setAlarm() {}
+const timeRemaining = document.getElementById("timeRemaining");
+const alarmSet = document.getElementById("alarmSet");
+let timer;
+
+function setAlarm() {
+  clearInterval(timer);
+  document.body.style.animation = "none";
+  document.body.style.color = "black";
+
+  const seconds = Number(alarmSet.value);
+  let count = seconds;
+  timeRemaining.textContent = count;
+  timer = setInterval(function() {
+    count--;
+    timeRemaining.textContent = count;
+     if (count <= 0) {
+        clearInterval(timer);
+        playAlarm();
+
+        document.body.style.animation = "flash 0.5s infinite";
+     } 
+
+  }, 1000);
+  }
+
+  pauseAlarm = function() {
+    clearInterval(timer);
+    audio.pause();
+  };
+
+  
+
+
+
 
 // DO NOT EDIT BELOW HERE
 
