@@ -13,3 +13,31 @@
 h1 {
   text-align: center;
 }
+
+body {
+  font-size: 26px;
+}
+
+button {
+  font-size: 22px;
+  padding: 12px 24px;
+}
+
+input {
+  font-size: 22px;
+  padding: 10px;
+}
+@keyframes flash {
+  0% {
+    color: rgb(238, 51, 34);
+    background-color: white;
+  }
+  50% {
+    color: white;
+    background-color: rgb(140, 32, 203);
+  }
+  100% {
+    color: rgb(140, 32, 203);
+    background-color: white;
+  }
+}
