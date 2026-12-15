@@ -1,1 +1,41 @@
 /** Write your CSS in here **/
+
+h1 {
+    color: rgb(146, 134, 203);
+    font-size: 45px;
+    text-align: center;
+    text-shadow: 3px 3px 4px rgb(153, 206, 205);
+}
+body {
+    background-color: rgb(177, 190, 191);
+    text-align: center;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+ 
+.quote-box {
+    background-color: aliceblue;
+    padding: 30px;
+    border-radius: 5px;
+    width: 60%;
+    margin: 0 auto;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#new-quote {
+    font-size: 25px;
+    color: black;
+    background-color: rgb(186, 176, 234);
+}
+
+.author-container {
+    display: flex;
+    justify-content: end;
+}
